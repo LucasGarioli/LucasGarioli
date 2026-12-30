@@ -1,6 +1,6 @@
 # Lucas Garioli
 
-**Software developer · Acoustics and audiovisual systems**
+**Software developer · Acoustics and audiovisual systems**<br>
 Founder of [Garioli Labs](https://gariolilabs.com), Brazil
 
 I have 20 years of experience in live sound, across FOH, monitors, broadcast and recording. Today I design, simulate and deploy complete audio, video and lighting systems for churches, theaters, auditoriums, subway stations and studios.
